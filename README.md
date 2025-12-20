@@ -1,2 +1,2 @@
 # FinalProg
-Final Submission for Programming for Psych TC
+Sadly, an attempt to knock together a joystick input based maze task incorportating the aperture component as a prototype for one of my labs made my PsychoPy go screwey late into the process, so instead, I'm afraid I need to do the non-code design submission based on the earlier button-holding task we discussed. I had wanted to go ahead and actually have some code for this, but students plan and computers laugh, I guess.
